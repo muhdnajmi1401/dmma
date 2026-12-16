@@ -1,5 +1,5 @@
 const PREFIX='dmma-shell-'+self.registration.scope+'-';
-const CACHE=PREFIX+'1.2.6';
+const CACHE=PREFIX+'1.2.7';
 const SHELL=['./','./index.html','./style.css','./app.js','./config.js','./manifest.json','./icons/logo.png','./icons/icon-192.png','./icons/icon-512.png'];
 const URLS=new Set(SHELL.map(p=>new URL(p,self.registration.scope).href));
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(SHELL.map(p=>new Request(new URL(p,self.registration.scope),{cache:'reload'})))).then(()=>self.skipWaiting())));
