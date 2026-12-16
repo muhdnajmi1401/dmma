@@ -1,10 +1,1 @@
-
-window.DMMA_SYSTEMS = [
-  {
-    id: 'dmwm',
-    name: 'DMWM',
-    description: 'Workshop Management',
-    icon: '⚒',
-    url: 'https://script.google.com/macros/s/AKfycbwP5SEO6mUqCNEG3h6F458Y7hBjnMabETT_lGVKY-nyb8dSmMTYrUZD4ztmCfEMQdCL/exec'
-  }
-];
+window.DMMA_LOGIN_URL = 'https://script.google.com/macros/s/AKfycbxsTvw2OOU8Gt2Nf5JwDc3wQFiSwd1x9sAumQQrDYedy1VzKIDg5wZlUkke3bXEDhF1/exec?dmma=login';
